@@ -1,0 +1,229 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+1,Everest Headphones,Electronics,Headphones,2493.15,1798.49
+2,Vertex Headphones,Electronics,Headphones,7824.47,5893.2
+3,Nimbus Headphones,Electronics,Headphones,35090.59,19781.8
+4,Everest Headphones,Electronics,Headphones,28007.07,19381.35
+5,Vertex Smartphone,Electronics,Smartphone,30589.65,20381.7
+6,Zentra Smartphone,Electronics,Smartphone,8335.34,5538.65
+7,Zentra Smartphone,Electronics,Smartphone,31069.06,17804.98
+8,Nimbus Smartphone,Electronics,Smartphone,13171.19,9489.03
+9,Nova Laptop,Electronics,Laptop,30455.7,19067.2
+10,Zentra Laptop,Electronics,Laptop,4661.61,2903.68
+11,Zentra Laptop,Electronics,Laptop,41043.8,25460.41
+12,Meadow Laptop,Electronics,Laptop,51722.56,31348.85
+13,Everest Smartwatch,Electronics,Smartwatch,10135.22,6640.39
+14,Zentra Smartwatch,Electronics,Smartwatch,52236.24,40215.81
+15,Meadow Smartwatch,Electronics,Smartwatch,19426.96,11391.91
+16,Vertex Smartwatch,Electronics,Smartwatch,22696.87,13700.68
+17,Nimbus Speaker,Electronics,Speaker,53384.56,41489.12
+18,Cobalt Speaker,Electronics,Speaker,37965.68,27441.38
+19,Urbano Speaker,Electronics,Speaker,39964.58,28660.88
+20,Nova Speaker,Electronics,Speaker,52165.01,36835.85
+21,Vertex Power Bank,Electronics,Power Bank,32510.57,20139.59
+22,Nimbus Power Bank,Electronics,Power Bank,36399.63,27745.83
+23,Craftly Power Bank,Electronics,Power Bank,10362.29,8064.19
+24,Meadow Power Bank,Electronics,Power Bank,7974.13,5440.81
+25,Meadow Tablet,Electronics,Tablet,46526.26,35998.04
+26,Urbano Tablet,Electronics,Tablet,14206.18,9197.05
+27,Prime Tablet,Electronics,Tablet,15960.51,9109.17
+28,Urbano Tablet,Electronics,Tablet,43531.46,27316.46
+29,Cobalt Camera,Electronics,Camera,35978.42,20735.47
+30,Everest Camera,Electronics,Camera,9859.73,7377.14
+31,Vertex Camera,Electronics,Camera,41844.15,31373.58
+32,Nimbus Camera,Electronics,Camera,44721.31,28802.33
+33,Craftly Router,Electronics,Router,51908.31,33279.33
+34,Everest Router,Electronics,Router,16431.78,10022.81
+35,Prime Router,Electronics,Router,35624.76,23776.24
+36,Nova Router,Electronics,Router,18728.85,11681.01
+37,Zentra Earbuds,Electronics,Earbuds,16683.44,9707.81
+38,Nova Earbuds,Electronics,Earbuds,48891.88,32785.39
+39,Vertex Earbuds,Electronics,Earbuds,51764.13,32944.4
+40,Nimbus Earbuds,Electronics,Earbuds,2801.25,1876.62
+41,Cobalt T-Shirt,Fashion,T-Shirt,3748.24,2223.9
+42,Urbano T-Shirt,Fashion,T-Shirt,3761.32,2540.76
+43,Urbano T-Shirt,Fashion,T-Shirt,1436.63,1099.82
+44,Prime T-Shirt,Fashion,T-Shirt,1643.23,990.34
+45,Urbano Kurti,Fashion,Kurti,3698.05,2761.86
+46,Everest Kurti,Fashion,Kurti,2055.82,1473.85
+47,Prime Kurti,Fashion,Kurti,2246.98,1726.34
+48,Nova Kurti,Fashion,Kurti,2116.56,1348.21
+49,Cobalt Running Shoes,Fashion,Running Shoes,857.68,630.87
+50,Everest Running Shoes,Fashion,Running Shoes,3632.18,2276.04
+51,Urbano Running Shoes,Fashion,Running Shoes,4125.89,2500.46
+52,Craftly Running Shoes,Fashion,Running Shoes,1567.66,1173.62
+53,Meadow Handbag,Fashion,Handbag,1153.62,821.97
+54,Everest Handbag,Fashion,Handbag,3118.15,1937.54
+55,Vertex Handbag,Fashion,Handbag,759.77,580.22
+56,Zentra Handbag,Fashion,Handbag,3002.02,2170.45
+57,Craftly Sunglasses,Fashion,Sunglasses,1680.25,964.26
+58,Vertex Sunglasses,Fashion,Sunglasses,1388.44,846.67
+59,Zentra Sunglasses,Fashion,Sunglasses,517.67,362.87
+60,Everest Sunglasses,Fashion,Sunglasses,1704.08,1182.8
+61,Meadow Formal Shirt,Fashion,Formal Shirt,1090.44,692.56
+62,Zentra Formal Shirt,Fashion,Formal Shirt,529.06,404.31
+63,Cobalt Formal Shirt,Fashion,Formal Shirt,2913.97,1881.86
+64,Meadow Formal Shirt,Fashion,Formal Shirt,2694.3,1950.83
+65,Cobalt Jeans,Fashion,Jeans,3748.46,2735.96
+66,Cobalt Jeans,Fashion,Jeans,2180.38,1450.38
+67,Nimbus Jeans,Fashion,Jeans,2547.38,1613.38
+68,Meadow Jeans,Fashion,Jeans,2535.81,1651.84
+69,Nimbus Watch,Fashion,Watch,3013.55,2275.65
+70,Meadow Watch,Fashion,Watch,4007.05,2850.59
+71,Cobalt Watch,Fashion,Watch,3228.54,2098.04
+72,Cobalt Watch,Fashion,Watch,3565.09,2748.35
+73,Everest Backpack,Fashion,Backpack,783.75,501.05
+74,Everest Backpack,Fashion,Backpack,4340.33,2401.36
+75,Vertex Backpack,Fashion,Backpack,2464.95,1765.99
+76,Zentra Backpack,Fashion,Backpack,3816.88,2618.47
+77,Meadow Jacket,Fashion,Jacket,861.72,491.63
+78,Urbano Jacket,Fashion,Jacket,2385.28,1674.63
+79,Cobalt Jacket,Fashion,Jacket,623.53,373.76
+80,Prime Jacket,Fashion,Jacket,1088.61,729.25
+81,Nova Mixer Grinder,Home & Kitchen,Mixer Grinder,9194.32,6120.42
+82,Craftly Mixer Grinder,Home & Kitchen,Mixer Grinder,3175.77,2432.14
+83,Vertex Mixer Grinder,Home & Kitchen,Mixer Grinder,3022.82,1851.27
+84,Nova Mixer Grinder,Home & Kitchen,Mixer Grinder,11075.27,8510.23
+85,Urbano Air Fryer,Home & Kitchen,Air Fryer,4995.33,3168.52
+86,Cobalt Air Fryer,Home & Kitchen,Air Fryer,4371.35,2410.41
+87,Meadow Air Fryer,Home & Kitchen,Air Fryer,954.25,547.21
+88,Craftly Air Fryer,Home & Kitchen,Air Fryer,6179.24,3643.4
+89,Cobalt Cookware Set,Home & Kitchen,Cookware Set,439.92,306.79
+90,Nimbus Cookware Set,Home & Kitchen,Cookware Set,4056.78,2720.62
+91,Everest Cookware Set,Home & Kitchen,Cookware Set,9757.93,6712.53
+92,Vertex Cookware Set,Home & Kitchen,Cookware Set,3284.66,2388.96
+93,Everest Bedsheet,Home & Kitchen,Bedsheet,3662.45,2719.6
+94,Nova Bedsheet,Home & Kitchen,Bedsheet,4093.83,2588.97
+95,Everest Bedsheet,Home & Kitchen,Bedsheet,5429.28,3265.63
+96,Prime Bedsheet,Home & Kitchen,Bedsheet,11133.85,8354.66
+97,Zentra Water Bottle,Home & Kitchen,Water Bottle,3851.17,2618.37
+98,Meadow Water Bottle,Home & Kitchen,Water Bottle,6957.66,4438.64
+99,Nova Water Bottle,Home & Kitchen,Water Bottle,7498.42,4900.94
+100,Prime Water Bottle,Home & Kitchen,Water Bottle,2862.64,1952.72
+101,Vertex LED Bulb,Home & Kitchen,LED Bulb,8929.28,6379.66
+102,Craftly LED Bulb,Home & Kitchen,LED Bulb,5740.45,3503.23
+103,Nova LED Bulb,Home & Kitchen,LED Bulb,1131.88,847.97
+104,Urbano LED Bulb,Home & Kitchen,LED Bulb,4591.89,3180.04
+105,Vertex Vacuum Cleaner,Home & Kitchen,Vacuum Cleaner,1825.5,1036.96
+106,Vertex Vacuum Cleaner,Home & Kitchen,Vacuum Cleaner,9533.27,7147.47
+107,Urbano Vacuum Cleaner,Home & Kitchen,Vacuum Cleaner,7050.8,4870.15
+108,Vertex Vacuum Cleaner,Home & Kitchen,Vacuum Cleaner,11825.66,6704.96
+109,Everest Cooker,Home & Kitchen,Cooker,2926.5,1892.65
+110,Zentra Cooker,Home & Kitchen,Cooker,11081.99,6376.83
+111,Meadow Cooker,Home & Kitchen,Cooker,7386.49,4109.81
+112,Nimbus Cooker,Home & Kitchen,Cooker,652.41,427.77
+113,Craftly Curtains,Home & Kitchen,Curtains,8690.79,5446.18
+114,Cobalt Curtains,Home & Kitchen,Curtains,1861.62,1154.72
+115,Urbano Curtains,Home & Kitchen,Curtains,9239.47,7031.59
+116,Vertex Curtains,Home & Kitchen,Curtains,10321.13,6840.82
+117,Meadow Storage Box,Home & Kitchen,Storage Box,7224.32,4188.73
+118,Everest Storage Box,Home & Kitchen,Storage Box,4341.6,3223.22
+119,Vertex Storage Box,Home & Kitchen,Storage Box,11310.44,7762.87
+120,Craftly Storage Box,Home & Kitchen,Storage Box,6278.19,4852.04
+121,Zentra Basmati Rice,Grocery,Basmati Rice,466.22,285.59
+122,Craftly Basmati Rice,Grocery,Basmati Rice,111.39,74.56
+123,Nimbus Basmati Rice,Grocery,Basmati Rice,215.55,132.01
+124,Nova Basmati Rice,Grocery,Basmati Rice,729.58,450.28
+125,Vertex Cooking Oil,Grocery,Cooking Oil,841.47,536.89
+126,Meadow Cooking Oil,Grocery,Cooking Oil,669.49,455.04
+127,Meadow Cooking Oil,Grocery,Cooking Oil,226.78,170.88
+128,Prime Cooking Oil,Grocery,Cooking Oil,268.29,194.2
+129,Meadow Green Tea,Grocery,Green Tea,488.84,285.52
+130,Craftly Green Tea,Grocery,Green Tea,394.22,217.8
+131,Cobalt Green Tea,Grocery,Green Tea,665.06,501.92
+132,Craftly Green Tea,Grocery,Green Tea,759.88,469.87
+133,Vertex Dry Fruits,Grocery,Dry Fruits,1025.69,633.27
+134,Everest Dry Fruits,Grocery,Dry Fruits,175.21,116.74
+135,Vertex Dry Fruits,Grocery,Dry Fruits,1039.6,638.88
+136,Meadow Dry Fruits,Grocery,Dry Fruits,1172.04,722.28
+137,Vertex Spices Combo,Grocery,Spices Combo,953.27,608.24
+138,Craftly Spices Combo,Grocery,Spices Combo,251.13,194.89
+139,Zentra Spices Combo,Grocery,Spices Combo,902.18,573.9
+140,Everest Spices Combo,Grocery,Spices Combo,477.33,296.42
+141,Zentra Atta,Grocery,Atta,921.74,633.81
+142,Cobalt Atta,Grocery,Atta,1083.44,683.74
+143,Craftly Atta,Grocery,Atta,391.68,241.08
+144,Vertex Atta,Grocery,Atta,831.37,553.19
+145,Craftly Pulses,Grocery,Pulses,362.93,237.66
+146,Nimbus Pulses,Grocery,Pulses,284.29,218.08
+147,Vertex Pulses,Grocery,Pulses,644.88,411.94
+148,Zentra Pulses,Grocery,Pulses,389.45,292.59
+149,Nova Snacks Pack,Grocery,Snacks Pack,1139.6,646.27
+150,Cobalt Snacks Pack,Grocery,Snacks Pack,187.77,128.27
+151,Urbano Snacks Pack,Grocery,Snacks Pack,778.84,572.63
+152,Cobalt Snacks Pack,Grocery,Snacks Pack,522.8,317.28
+153,Prime Face Wash,Beauty,Face Wash,1250.54,933.8
+154,Craftly Face Wash,Beauty,Face Wash,1248.47,796.66
+155,Prime Face Wash,Beauty,Face Wash,1126.95,745.72
+156,Urbano Face Wash,Beauty,Face Wash,2013.89,1381.58
+157,Prime Shampoo,Beauty,Shampoo,554.56,343.73
+158,Vertex Shampoo,Beauty,Shampoo,330.85,203.75
+159,Vertex Shampoo,Beauty,Shampoo,2378.96,1499.88
+160,Zentra Shampoo,Beauty,Shampoo,1156.26,705.56
+161,Everest Perfume,Beauty,Perfume,1234.33,883.67
+162,Vertex Perfume,Beauty,Perfume,2476.89,1671.65
+163,Everest Perfume,Beauty,Perfume,2305.24,1381.43
+164,Prime Perfume,Beauty,Perfume,2107.22,1166.22
+165,Craftly Trimmer,Beauty,Trimmer,811.82,516.57
+166,Nova Trimmer,Beauty,Trimmer,1288.25,902.74
+167,Prime Trimmer,Beauty,Trimmer,2288.82,1689.75
+168,Cobalt Trimmer,Beauty,Trimmer,1744.02,1055.64
+169,Urbano Skincare Kit,Beauty,Skincare Kit,512.3,321.97
+170,Urbano Skincare Kit,Beauty,Skincare Kit,695.6,445.72
+171,Nimbus Skincare Kit,Beauty,Skincare Kit,1742.33,1056.02
+172,Nova Skincare Kit,Beauty,Skincare Kit,442.66,336.0
+173,Nimbus Hair Dryer,Beauty,Hair Dryer,139.55,93.42
+174,Prime Hair Dryer,Beauty,Hair Dryer,1646.4,1202.93
+175,Prime Hair Dryer,Beauty,Hair Dryer,712.65,461.2
+176,Zentra Hair Dryer,Beauty,Hair Dryer,1980.49,1246.93
+177,Cobalt Makeup Kit,Beauty,Makeup Kit,1592.85,1036.8
+178,Vertex Makeup Kit,Beauty,Makeup Kit,618.55,402.64
+179,Nimbus Makeup Kit,Beauty,Makeup Kit,1962.07,1253.64
+180,Meadow Makeup Kit,Beauty,Makeup Kit,1751.76,1010.26
+181,Nimbus Yoga Mat,Sports,Yoga Mat,3384.1,2472.52
+182,Prime Yoga Mat,Sports,Yoga Mat,12910.48,7416.94
+183,Urbano Yoga Mat,Sports,Yoga Mat,10739.32,7517.4
+184,Meadow Yoga Mat,Sports,Yoga Mat,5033.39,3424.66
+185,Cobalt Dumbbells,Sports,Dumbbells,458.77,287.32
+186,Cobalt Dumbbells,Sports,Dumbbells,13880.95,9680.03
+187,Prime Dumbbells,Sports,Dumbbells,10352.88,7086.98
+188,Meadow Dumbbells,Sports,Dumbbells,6483.3,5039.09
+189,Nova Cricket Bat,Sports,Cricket Bat,6816.74,4381.92
+190,Zentra Cricket Bat,Sports,Cricket Bat,4698.36,3308.64
+191,Prime Cricket Bat,Sports,Cricket Bat,4378.25,2870.8
+192,Cobalt Cricket Bat,Sports,Cricket Bat,3161.23,2038.82
+193,Nimbus Football,Sports,Football,589.36,451.98
+194,Nimbus Football,Sports,Football,4866.23,3728.62
+195,Craftly Football,Sports,Football,3920.86,2643.89
+196,Nova Football,Sports,Football,13474.77,8483.33
+197,Prime Resistance Bands,Sports,Resistance Bands,7549.2,4965.63
+198,Craftly Resistance Bands,Sports,Resistance Bands,13837.83,8845.16
+199,Urbano Resistance Bands,Sports,Resistance Bands,12334.16,9057.6
+200,Urbano Resistance Bands,Sports,Resistance Bands,13739.52,9595.97
+201,Prime Cycling Helmet,Sports,Cycling Helmet,3102.47,1794.66
+202,Urbano Cycling Helmet,Sports,Cycling Helmet,13958.65,10663.02
+203,Vertex Cycling Helmet,Sports,Cycling Helmet,6528.18,3859.92
+204,Cobalt Cycling Helmet,Sports,Cycling Helmet,11761.71,7641.08
+205,Nova Treadmill,Sports,Treadmill,4141.38,3212.21
+206,Nimbus Treadmill,Sports,Treadmill,8379.01,4910.63
+207,Vertex Treadmill,Sports,Treadmill,586.75,445.61
+208,Cobalt Treadmill,Sports,Treadmill,6997.55,3879.49
+209,Zentra Notebook Set,Stationery,Notebook Set,693.3,522.46
+210,Cobalt Notebook Set,Stationery,Notebook Set,790.68,454.83
+211,Everest Notebook Set,Stationery,Notebook Set,931.48,702.82
+212,Everest Notebook Set,Stationery,Notebook Set,1439.46,836.21
+213,Nimbus Pen Pack,Stationery,Pen Pack,411.65,284.26
+214,Cobalt Pen Pack,Stationery,Pen Pack,476.87,352.94
+215,Nimbus Pen Pack,Stationery,Pen Pack,1353.72,1016.36
+216,Prime Pen Pack,Stationery,Pen Pack,871.66,514.64
+217,Meadow Backpack Organizer,Stationery,Backpack Organizer,834.76,500.8
+218,Meadow Backpack Organizer,Stationery,Backpack Organizer,637.69,458.87
+219,Everest Backpack Organizer,Stationery,Backpack Organizer,1105.38,683.71
+220,Craftly Backpack Organizer,Stationery,Backpack Organizer,1227.93,881.64
+221,Nimbus Desk Lamp,Stationery,Desk Lamp,679.28,429.16
+222,Cobalt Desk Lamp,Stationery,Desk Lamp,657.56,462.47
+223,Urbano Desk Lamp,Stationery,Desk Lamp,1458.74,802.61
+224,Cobalt Desk Lamp,Stationery,Desk Lamp,1406.8,1055.07
+225,Vertex Art Kit,Stationery,Art Kit,870.63,486.06
+226,Nimbus Art Kit,Stationery,Art Kit,192.96,140.8
+227,Nova Art Kit,Stationery,Art Kit,795.99,514.74
+228,Everest Art Kit,Stationery,Art Kit,1020.46,625.4

@@ -1,0 +1,26 @@
+store_id,store_name,city,state,region,store_type
+1,Kochi Flagship,Kochi,Kerala,South,Express
+2,Nagpur Express,Nagpur,Maharashtra,West,High Street
+3,Delhi Flagship,Delhi,Delhi,North,Flagship
+4,Hyderabad Flagship,Hyderabad,Telangana,South,Express
+5,Chennai High Street,Chennai,Tamil Nadu,South,High Street
+6,Ahmedabad Flagship,Ahmedabad,Gujarat,West,Express
+7,Gurugram High Street,Gurugram,Haryana,North,Express
+8,Lucknow Mall Outlet,Lucknow,Uttar Pradesh,North,Mall Outlet
+9,Chandigarh Mall Outlet,Chandigarh,Punjab,North,Flagship
+10,Mumbai Express,Mumbai,Maharashtra,West,Express
+11,Pune Mall Outlet,Pune,Maharashtra,West,Flagship
+12,Jaipur Flagship,Jaipur,Rajasthan,North,Flagship
+13,Indore Mall Outlet,Indore,Madhya Pradesh,Central,Flagship
+14,Bengaluru High Street,Bengaluru,Karnataka,South,Mall Outlet
+15,Kolkata Mall Outlet,Kolkata,West Bengal,East,Mall Outlet
+16,Lucknow High Street,Lucknow,Uttar Pradesh,North,High Street
+17,Bengaluru Express,Bengaluru,Karnataka,South,Mall Outlet
+18,Kolkata High Street,Kolkata,West Bengal,East,Flagship
+19,Chandigarh Flagship,Chandigarh,Punjab,North,Mall Outlet
+20,Indore Flagship,Indore,Madhya Pradesh,Central,High Street
+21,Indore Mall Outlet,Indore,Madhya Pradesh,Central,Express
+22,Chennai Mall Outlet,Chennai,Tamil Nadu,South,Flagship
+23,Kochi Express,Kochi,Kerala,South,Flagship
+24,Mumbai Express,Mumbai,Maharashtra,West,Flagship
+25,Kochi Express,Kochi,Kerala,South,High Street
